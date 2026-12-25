@@ -1,0 +1,65 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 850 >>
+stream
+BT /F2 15 Tf 50 740.0 Td (Northstar Cloud Engineering Handbook \(Page 1\)) Tj ET
+BT /F1 10.5 Tf 50 712.0 Td (1. Working Hours & Remote Collaboration) Tj ET
+BT /F1 10.5 Tf 50 694.0 Td (Core collaboration hours are 10:00 AM to 4:00 PM IST Monday through Friday.) Tj ET
+BT /F1 10.5 Tf 50 676.0 Td (Engineers receive an annual home-office and learning stipend of $1,200 per year.) Tj ET
+BT /F1 10.5 Tf 50 658.0 Td (All pull requests require at least one peer approval and green CI tests before merging.) Tj ET
+BT /F1 10.5 Tf 50 640.0 Td () Tj ET
+BT /F1 10.5 Tf 50 616.0 Td (2. Time Off & Leave Policy) Tj ET
+BT /F1 10.5 Tf 50 598.0 Td (Full-time team members receive 24 days of paid annual leave plus 12 public holidays.) Tj ET
+BT /F1 10.5 Tf 50 580.0 Td (Parental leave covers 16 weeks fully paid for primary caregivers and 6 weeks for secondary.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 977 >>
+stream
+BT /F2 15 Tf 50 740.0 Td (Northstar Security & AI Usage Guidelines \(Page 2\)) Tj ET
+BT /F1 10.5 Tf 50 712.0 Td (3. Secrets & Cloud Access Policy) Tj ET
+BT /F1 10.5 Tf 50 694.0 Td (API keys and database credentials must never be committed to Git repositories.) Tj ET
+BT /F1 10.5 Tf 50 676.0 Td (Secrets are rotated every 90 days using AWS Secrets Manager or environment vaults.) Tj ET
+BT /F1 10.5 Tf 50 658.0 Td (Production deployments require two-factor authentication and staging dry-runs.) Tj ET
+BT /F1 10.5 Tf 50 640.0 Td () Tj ET
+BT /F1 10.5 Tf 50 616.0 Td (4. Internal AI & RAG System Standards) Tj ET
+BT /F1 10.5 Tf 50 598.0 Td (Customer-facing RAG assistants must cite exact source document chunks and page numbers.) Tj ET
+BT /F1 10.5 Tf 50 580.0 Td (When retrieved evidence is insufficient, chatbots must refuse rather than guess answers.) Tj ET
+BT /F1 10.5 Tf 50 562.0 Td (Approved vector indexes use 800-character chunks with 150-character overlap for recall.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000001227 00000 n 
+0000001363 00000 n 
+0000002391 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2527
+%%EOF
